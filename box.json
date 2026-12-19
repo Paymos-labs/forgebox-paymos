@@ -1,0 +1,54 @@
+{
+    "name": "Paymos SDK for CFML & BoxLang",
+    "slug": "paymos-sdk",
+    "version": "1.0.0",
+    "author": "Paymos Labs <support@paymos.io>",
+    "homepage": "https://paymos.io/",
+    "documentation": "https://paymos.io/docs/server-sdks",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Paymos-labs/forgebox-paymos"
+    },
+    "bugs": "https://github.com/Paymos-labs/forgebox-paymos/issues",
+    "shortDescription": "Zero-dependency CFML and BoxLang SDK for Paymos crypto payments, HMAC-SHA256 signing, Hosted Checkout URL validation, and webhook verification.",
+    "type": "modules",
+    "license": [
+        {
+            "type": "MIT",
+            "URL": "https://github.com/Paymos-labs/forgebox-paymos/blob/main/LICENSE"
+        }
+    ],
+    "keywords": [
+        "paymos",
+        "payments",
+        "crypto",
+        "stablecoins",
+        "webhooks",
+        "hmac",
+        "checkout",
+        "boxlang",
+        "cfml",
+        "coldbox"
+    ],
+    "engines": [
+        {
+            "type": "lucee",
+            "version": ">=5.3.0"
+        },
+        {
+            "type": "boxlang",
+            "version": ">=1.0.0"
+        },
+        {
+            "type": "adobe",
+            "version": ">=2021.0.0"
+        }
+    ],
+    "location": "forgeboxStorage",
+    "ignore": [
+        ".git*",
+        ".github*",
+        "tests/*",
+        "test-harness/*"
+    ]
+}

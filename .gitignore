@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+modules/
+test-harness/
+.CommandBox/
+.boxlang/
+.idea/
+.vscode/
